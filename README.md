@@ -1,4 +1,4 @@
-Taskcla is to build a simple hospital system defined in grpc using Spring
+Task is to build a simple hospital system defined in grpc using Spring
 Boot with Hibernate and JPA that makes it possible to enter and store
 information about patient treatments.
 ------------------
